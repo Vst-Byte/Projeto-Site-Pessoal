@@ -1,0 +1,144 @@
+/* Fonte utilizada no site */
+*{ 
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+/* Corpo do site, imagem de fundo*/
+body{
+background: url(https://i.redd.it/kt1r2lr0w86a1.png) no-repeat center center fixed;    
+background-size: 1920px 1080px;
+background-position: center;
+background-repeat: no-repeat;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+color: white;
+}
+ /* Card Principal*/ 
+.card{  
+width: 500px;
+height: 575px;
+border-radius: 25px;
+padding-top: 20px;
+text-align: center;
+position: relative;
+background: linear-gradient(180deg, rgba(200, 195, 202, 0.8), rgba(62, 62, 70, 0.95));
+backdrop-filter: blur(10px);
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+border: 1px solid rgba(255, 255, 255, 0.1);
+}
+/* Cards Secundários contendo as redes sociais*/
+.lista-de-cards {
+display: flex;
+flex-direction: column;
+align-items: center;    
+gap: 20px;              
+width: 100%;  
+margin-top: 80px;          
+}
+
+.card_pequeno{
+width: 90%;
+height: 75px;
+max-width: 400px;
+border-radius: 25px;
+display: flex;
+justify-content: center; 
+align-items: center;
+text-decoration: none;  
+color: white;
+font-size: 16px;
+font-weight: 500;       
+letter-spacing: 0.5px;
+transition: all 0.3s ease;
+gap: 15px;
+background: linear-gradient(180deg, rgba(169, 163, 172, 0.8), rgba(40, 40, 44, 0.95));
+backdrop-filter: blur(10px);
+box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+border: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+.card_pequeno i {
+    font-size: 2.5rem;
+    margin-left: 0%;
+}
+
+.card_pequeno:hover {
+background: rgba(255, 255, 255, 0.2);
+transform: scale(1.02);
+}
+/* Imagem de icon/avatar utilizada no Card Principal*/
+.avatar img {
+width: 110px;
+height: 110px;
+border-radius: 50%; 
+border: 3px solid rgba(255,255,255,0.2);
+margin-top: 10px;
+margin-bottom: 15px;
+object-fit: cover;
+}
+/* Escritas entre o avatar/Cards Secundários*/
+.username{
+font-size: 24px;
+font-weight: 700;
+text-shadow: 0 0 10px rgba( 255, 255, 255, 0.7);
+margin-top: -365px;
+}
+ .role{
+font-size: 12px ;
+color:linear-gradient(180deg, rgba(200, 195, 202, 0.8), rgba(62, 62, 70, 0.95));
+margin-bottom: 100px;
+letter-spacing: 0.3px;
+ }
+
+
+.icon{ 
+width: 25px;
+height: 25px;
+min-width: 25px;  
+min-height: 25px; 
+max-width: 25px;  
+max-height: 25px;
+flex-shrink: 0;
+background: (255, 255, 255 ,0.1);
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+text-decoration: none;
+font-size: 18px;
+transition: 0.3s;
+border: none;
+outline: none;
+margin: 0;
+
+}
+
+.views{
+position: absolute;
+bottom: 205px;
+left: 740px;
+font-size: 14px;
+color: rgb(255, 255, 255);
+z-index: 10;
+}
+
+.icon:hover{
+background: rgb(255, 255, 255);
+color: #333;
+transform: scale(1.0px);
+box-shadow: 0 0 5px rgb(255, 255, 255);
+}
+
+
+
+
+
+
+
+
+
